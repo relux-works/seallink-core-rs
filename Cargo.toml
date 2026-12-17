@@ -1,0 +1,10 @@
+[package]
+name = "seallink-core"
+version = "0.0.1"
+edition = "2021"
+rust-version = "1.75"
+description = "Typed SealLink observation boundary for native clients"
+publish = false
+
+[lib]
+path = "src/lib.rs"
